@@ -139,6 +139,28 @@ This repository contains my internship assignments completed as part of the **Ce
 
 ---
 
+##  Assignment 06 – Apache Spark Fundamentals
+
+ **Topics Covered**
+
+- Apache Spark Architecture
+- Driver, Cluster Manager & Executors
+- Lazy Evaluation
+- Directed Acyclic Graph (DAG)
+- CSV and Parquet File Handling
+- Predicate Pushdown
+- DataFrame Transformations & Actions
+- Column Selection and Filtering
+- Renaming Columns and Type Casting
+- Client Mode vs Cluster Mode
+- Spark Fault Tolerance
+
+**Files**
+
+* `Spark_Assignment_week_6.ipynb` –
+* `README.md` – 
+* `Brief_Insights.txt` 
+
 ## Technologies Used
 
 * Python

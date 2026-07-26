@@ -1,0 +1,15 @@
+Brief Insights
+
+1. Understood the architecture of Apache Spark, including the responsibilities of the Driver, Cluster Manager, and Executors.
+
+2. Learned how Spark's lazy evaluation optimizes execution by building a DAG before running computations.
+
+3. Practiced reading and writing CSV and Parquet files using PySpark.
+
+4. Applied DataFrame operations including filtering, selecting columns, renaming fields, casting data types, and creating new calculated columns.
+
+5. Explored Spark concepts such as transformations, actions, predicate pushdown, client vs cluster mode, and fault tolerance.
+
+6. Observed how columnar storage in Parquet improves query performance and reduces I/O compared to CSV.
+
+7. Gained hands-on experience with Spark DataFrame APIs for efficient large-scale data processing.
