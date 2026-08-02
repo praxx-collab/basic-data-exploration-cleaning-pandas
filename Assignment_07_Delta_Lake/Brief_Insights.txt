@@ -1,0 +1,58 @@
+Assignment 07 – Delta Lake MERGE Implementation
+
+Objective
+---------
+The objective of this assignment was to implement incremental data processing using Delta Lake in Databricks. The assignment involved loading the Superstore dataset, performing basic data cleaning, creating Delta tables, applying the MERGE operation, and validating the final results.
+
+Dataset Information
+-------------------
+Dataset Name : Sample - Superstore
+Total Records : 9994
+Total Columns : 21
+
+Work Performed
+--------------
+1. Loaded the Superstore dataset into a PySpark DataFrame using Databricks.
+2. Explored the dataset by displaying sample records, schema, row count, column names, and summary statistics.
+3. Performed basic data cleaning by:
+   - Checking for missing values.
+   - Checking duplicate records.
+   - Removing duplicate rows.
+   - Renaming columns by replacing spaces and hyphens with underscores.
+   - Converting numeric columns (Sales, Quantity, and Discount) to appropriate data types.
+4. Created a Delta table named 'superstore_master' from the cleaned dataset.
+5. Created an incremental dataset containing:
+   - One existing record for UPDATE.
+   - One new record for INSERT.
+6. Saved the incremental dataset as a Delta table named 'superstore_incremental'.
+7. Performed the Delta Lake MERGE operation using Order_ID as the matching key.
+8. Updated existing records and inserted new records into the master Delta table.
+9. Validated the MERGE operation by checking:
+   - Updated record.
+   - Newly inserted record.
+   - Final record count.
+
+Results
+-------
+Original Records : 9994
+Records After MERGE : 9995
+
+Key Learnings
+-------------
+- Learned how to create and manage Delta Tables in Databricks.
+- Understood the advantages of Delta Lake over traditional CSV files.
+- Gained practical experience with incremental data processing.
+- Implemented MERGE operation for updating existing records and inserting new records.
+- Learned how Delta Lake supports ACID transactions and efficient data management.
+
+Technologies Used
+-----------------
+- Databricks
+- Apache Spark
+- PySpark
+- Delta Lake
+- Python
+
+Conclusion
+----------
+Successfully implemented Delta Lake MERGE using Databricks and PySpark. The assignment demonstrated the complete workflow of loading data, performing basic data cleaning, creating Delta tables, simulating incremental data, executing the MERGE operation, and validating the final output.

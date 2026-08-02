@@ -65,7 +65,6 @@ This repository contains my internship assignments completed as part of the **Ce
 * `README.md`
 
 ---
----
 
 ### Assignment 03 – Advanced SQL Analysis using Superstore Dataset
 
@@ -161,20 +160,54 @@ This repository contains my internship assignments completed as part of the **Ce
 * `README.md` – 
 * `Brief_Insights.txt` 
 
+---
+
+## Assignment 07 – Delta Lake MERGE Implementation using Databricks
+
+**Topics Covered**
+
+- Introduction to Delta Lake
+- Databricks Workspace and Delta Tables
+- Data Loading using PySpark
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Handling Missing Values
+- Duplicate Record Validation
+- Column Renaming and Data Type Conversion
+- Incremental Data Processing
+- Delta Lake MERGE Operation
+- Slowly Changing Dimension (SCD Type 1)
+- Data Validation
+
+**Files**
+
+* `delta_scd_assignment.ipynb`
+* `customer_master.csv`
+* `customer_incremental.csv`
+* `Brief_Insights.txt`
+* `README.md`
+* `Screenshots/`
+
+---
+
 ## Technologies Used
 
 * Python
 * Pandas
 * MySQL
 * Apache Spark (PySpark)
+* Delta Lake
 * Microsoft Azure
 * Azure Storage Account
 * Azure Blob Storage
 * Azure Data Factory (ADF)
+* Databricks
 * Jupyter Notebook
 * VS Code
 * Git & GitHub
+
 ---
+
 
 ## Author
 
