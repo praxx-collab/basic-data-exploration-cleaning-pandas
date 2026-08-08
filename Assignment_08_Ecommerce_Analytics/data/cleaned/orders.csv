@@ -1,0 +1,501 @@
+order_id,customer_id,order_date,payment_method,order_status,region_code
+1,248.0,2025-11-25,Net Banking,Cancelled,East
+2,311.0,2025-12-29,Debit Card,Returned,East
+3,376.0,2025-03-29,UPI,Shipped,South
+4,390.0,2026-01-24,UPI,Delivered,East
+5,-1.0,2025-10-31,Net Banking,Delivered,East
+6,231.0,2024-11-30,Debit Card,Cancelled,North
+7,26.0,2025-10-17,UPI,Shipped,Central
+8,215.0,2025-10-18,Debit Card,Cancelled,East
+9,479.0,2025-05-14,Cash on Delivery,Returned,South
+10,391.0,2026-04-23,Debit Card,Shipped,Central
+11,-1.0,2025-04-06,Net Banking,Returned,West
+12,12.0,2025-07-02,Credit Card,Shipped,Central
+13,-1.0,2024-12-12,Debit Card,Cancelled,Central
+14,-1.0,2024-08-07,Credit Card,Delivered,East
+15,254.0,2025-04-04,Cash on Delivery,Shipped,East
+16,275.0,2025-02-11,Credit Card,Delivered,West
+17,69.0,2026-04-06,UPI,Returned,West
+18,188.0,2025-01-23,Credit Card,Shipped,North
+19,292.0,2026-02-08,Cash on Delivery,Cancelled,East
+20,284.0,2026-03-01,UPI,Delivered,West
+21,259.0,2025-12-14,Net Banking,Returned,Central
+22,-1.0,2025-07-08,Cash on Delivery,Delivered,South
+23,500.0,2025-03-06,Credit Card,Shipped,East
+24,-1.0,2026-05-18,UPI,Returned,South
+25,102.0,2025-05-10,Cash on Delivery,Shipped,Central
+26,-1.0,2024-11-16,Credit Card,Delivered,South
+27,-1.0,2026-01-13,UPI,Shipped,Central
+28,234.0,2026-02-24,Debit Card,Cancelled,East
+29,477.0,2025-04-18,Cash on Delivery,Returned,South
+30,202.0,2026-06-16,Cash on Delivery,Returned,Central
+31,173.0,2025-08-11,Cash on Delivery,Shipped,Central
+32,154.0,2025-07-29,Net Banking,Delivered,East
+33,170.0,2025-07-15,Credit Card,Shipped,Central
+34,-1.0,2025-05-09,Credit Card,Shipped,East
+35,496.0,2026-03-28,Cash on Delivery,Cancelled,North
+36,299.0,2025-03-29,Net Banking,Cancelled,Central
+37,323.0,2025-08-17,Cash on Delivery,Shipped,South
+38,421.0,2025-10-06,Debit Card,Delivered,Central
+39,486.0,2024-10-27,Credit Card,Cancelled,North
+40,-1.0,2024-12-18,UPI,Shipped,South
+41,212.0,2025-12-18,Debit Card,Shipped,Central
+42,397.0,2025-11-18,Cash on Delivery,Shipped,North
+43,362.0,2024-10-06,Debit Card,Cancelled,Central
+44,167.0,2026-05-19,Net Banking,Shipped,East
+45,-1.0,2025-03-09,Debit Card,Shipped,Central
+46,176.0,2026-06-01,Cash on Delivery,Returned,East
+47,313.0,2026-05-07,Net Banking,Cancelled,South
+48,143.0,2024-11-20,Cash on Delivery,Returned,South
+49,-1.0,2026-06-27,UPI,Returned,South
+50,354.0,2025-09-26,Net Banking,Returned,West
+51,179.0,2025-01-03,Cash on Delivery,Returned,East
+52,-1.0,2025-02-24,Cash on Delivery,Shipped,West
+53,420.0,2026-02-24,UPI,Cancelled,East
+54,-1.0,2026-06-23,UPI,Delivered,East
+55,474.0,2025-12-03,Net Banking,Returned,West
+56,110.0,2024-10-02,Debit Card,Returned,Central
+57,357.0,2026-02-20,UPI,Cancelled,North
+58,316.0,2024-10-01,Cash on Delivery,Cancelled,South
+59,-1.0,2026-06-27,Cash on Delivery,Cancelled,South
+60,27.0,2024-08-18,Credit Card,Shipped,East
+61,368.0,2026-05-25,Net Banking,Delivered,South
+62,3.0,2025-09-01,Cash on Delivery,Cancelled,West
+63,335.0,2025-12-07,Net Banking,Shipped,South
+64,388.0,2024-08-28,UPI,Returned,East
+65,-1.0,2026-04-27,Credit Card,Delivered,Central
+66,-1.0,2025-10-29,Cash on Delivery,Delivered,South
+67,214.0,2025-10-27,Debit Card,Delivered,West
+68,404.0,2025-06-14,Net Banking,Cancelled,East
+69,449.0,2026-03-24,Credit Card,Delivered,East
+70,291.0,2025-11-05,Cash on Delivery,Delivered,East
+71,146.0,2025-01-16,Net Banking,Shipped,South
+72,436.0,2026-07-08,Cash on Delivery,Shipped,East
+73,99.0,2024-09-01,Credit Card,Returned,South
+74,375.0,2025-10-06,Net Banking,Returned,South
+75,8.0,2025-02-22,UPI,Returned,Central
+76,-1.0,2025-09-30,Debit Card,Cancelled,Central
+77,439.0,2026-06-29,Net Banking,Shipped,Central
+78,168.0,2025-09-27,Credit Card,Shipped,North
+79,95.0,2025-08-05,Debit Card,Shipped,East
+80,480.0,2025-12-24,Debit Card,Delivered,East
+81,197.0,2026-03-29,Debit Card,Shipped,East
+82,-1.0,2024-11-27,UPI,Returned,Central
+83,371.0,2025-05-15,Cash on Delivery,Delivered,East
+84,335.0,2025-06-04,UPI,Cancelled,North
+85,-1.0,2025-01-24,Credit Card,Shipped,East
+86,82.0,2026-06-27,Net Banking,Returned,North
+87,-1.0,2026-03-26,UPI,Returned,Central
+88,114.0,2025-11-04,Debit Card,Cancelled,West
+89,79.0,2026-02-24,Net Banking,Returned,West
+90,360.0,2026-05-31,Cash on Delivery,Shipped,Central
+91,-1.0,2025-03-18,Debit Card,Cancelled,Central
+92,448.0,2024-11-15,Credit Card,Shipped,Central
+93,361.0,2025-07-30,UPI,Delivered,Central
+94,58.0,2025-08-28,Credit Card,Cancelled,Central
+95,275.0,2025-09-04,Debit Card,Cancelled,East
+96,438.0,2024-10-13,Cash on Delivery,Shipped,North
+97,349.0,2025-06-08,Debit Card,Shipped,North
+98,461.0,2025-05-13,Cash on Delivery,Shipped,North
+99,233.0,2025-08-29,Debit Card,Shipped,West
+100,289.0,2024-08-12,Credit Card,Shipped,East
+101,371.0,2025-12-31,Credit Card,Shipped,East
+102,419.0,2025-02-05,Credit Card,Cancelled,Central
+103,38.0,2026-05-24,Credit Card,Shipped,East
+104,359.0,2026-04-22,Credit Card,Delivered,North
+105,479.0,2025-11-23,Net Banking,Delivered,East
+106,210.0,2026-01-17,Debit Card,Cancelled,West
+107,-1.0,2024-12-10,Net Banking,Shipped,West
+108,193.0,2026-03-15,Credit Card,Cancelled,East
+109,61.0,2025-09-07,Debit Card,Shipped,Central
+110,66.0,2024-11-21,Debit Card,Delivered,North
+111,-1.0,2025-07-16,Net Banking,Shipped,Central
+112,-1.0,2024-12-05,Debit Card,Cancelled,West
+113,178.0,2024-12-21,Debit Card,Returned,South
+114,480.0,2025-10-17,Credit Card,Delivered,West
+115,315.0,2025-10-17,Credit Card,Cancelled,South
+116,35.0,2025-12-29,Credit Card,Delivered,West
+117,307.0,2026-06-12,Credit Card,Cancelled,North
+118,206.0,2024-11-25,Net Banking,Cancelled,Central
+119,112.0,2026-02-26,Credit Card,Cancelled,Central
+120,149.0,2026-02-23,Debit Card,Returned,Central
+121,307.0,2025-08-14,UPI,Cancelled,East
+122,449.0,2026-08-03,Debit Card,Cancelled,West
+123,154.0,2025-05-09,UPI,Delivered,Central
+124,486.0,2024-09-04,Cash on Delivery,Cancelled,West
+125,-1.0,2025-01-20,Net Banking,Delivered,East
+126,483.0,2026-03-18,Net Banking,Returned,West
+127,210.0,2025-08-17,Debit Card,Returned,West
+128,95.0,2025-01-31,Cash on Delivery,Shipped,South
+129,435.0,2024-09-21,Debit Card,Returned,South
+130,-1.0,2025-02-25,Net Banking,Delivered,Central
+131,212.0,2025-05-17,Net Banking,Cancelled,West
+132,125.0,2025-02-01,UPI,Cancelled,East
+133,332.0,2024-09-06,Credit Card,Shipped,East
+134,48.0,2026-01-05,Cash on Delivery,Cancelled,North
+135,138.0,2025-01-11,Net Banking,Delivered,North
+136,-1.0,2025-09-10,Cash on Delivery,Cancelled,West
+137,107.0,2026-07-10,UPI,Returned,North
+138,109.0,2026-04-10,Debit Card,Delivered,West
+139,469.0,2025-05-11,Debit Card,Cancelled,West
+140,-1.0,2025-06-01,Debit Card,Returned,East
+141,195.0,2025-08-03,Net Banking,Returned,East
+142,134.0,2026-07-17,UPI,Shipped,West
+143,51.0,2025-07-23,Net Banking,Returned,South
+144,-1.0,2026-06-19,UPI,Shipped,North
+145,-1.0,2024-09-09,Debit Card,Cancelled,North
+146,134.0,2024-09-03,Cash on Delivery,Shipped,East
+147,79.0,2025-12-20,Debit Card,Returned,South
+148,195.0,2025-04-12,Cash on Delivery,Cancelled,West
+149,282.0,2024-10-23,UPI,Returned,West
+150,495.0,2026-02-01,Net Banking,Shipped,South
+151,376.0,2025-09-12,UPI,Cancelled,South
+152,369.0,2025-12-09,Cash on Delivery,Shipped,South
+153,470.0,2026-05-10,Cash on Delivery,Delivered,Central
+154,18.0,2025-03-04,Credit Card,Delivered,North
+155,212.0,2026-05-14,Debit Card,Cancelled,North
+156,363.0,2026-03-03,Debit Card,Delivered,South
+157,259.0,2025-02-24,Net Banking,Returned,North
+158,317.0,2025-10-27,Cash on Delivery,Shipped,West
+159,9.0,2025-09-30,Credit Card,Shipped,North
+160,9.0,2025-10-20,Cash on Delivery,Returned,Central
+161,147.0,2024-12-17,Credit Card,Shipped,South
+162,55.0,2025-05-23,Credit Card,Cancelled,South
+163,99.0,2025-12-24,Cash on Delivery,Returned,East
+164,137.0,2025-05-25,Net Banking,Delivered,East
+165,492.0,2025-05-14,Net Banking,Shipped,Central
+166,125.0,2025-11-03,Debit Card,Returned,North
+167,335.0,2025-12-24,Credit Card,Delivered,West
+168,-1.0,2026-07-02,Net Banking,Shipped,North
+169,-1.0,2026-05-14,Credit Card,Cancelled,North
+170,-1.0,2024-10-03,Net Banking,Returned,Central
+171,440.0,2025-09-09,Credit Card,Delivered,South
+172,109.0,2025-02-15,Cash on Delivery,Shipped,East
+173,24.0,2025-05-23,Credit Card,Returned,Central
+174,289.0,2026-07-09,Credit Card,Cancelled,East
+175,9.0,2025-01-24,Debit Card,Cancelled,West
+176,-1.0,2025-09-09,Credit Card,Returned,South
+177,289.0,2025-06-15,Debit Card,Shipped,Central
+178,170.0,2025-05-05,Net Banking,Cancelled,North
+179,257.0,2026-04-30,UPI,Delivered,North
+180,224.0,2026-06-08,Debit Card,Delivered,East
+181,310.0,2025-04-28,Cash on Delivery,Shipped,East
+182,16.0,2025-08-17,UPI,Shipped,West
+183,117.0,2026-04-11,UPI,Shipped,West
+184,96.0,2025-08-13,Cash on Delivery,Shipped,North
+185,396.0,2026-06-24,Cash on Delivery,Returned,South
+186,366.0,2025-11-16,Credit Card,Delivered,East
+187,79.0,2024-08-09,Net Banking,Cancelled,West
+188,163.0,2025-08-28,UPI,Delivered,North
+189,3.0,2026-06-20,UPI,Shipped,East
+190,390.0,2024-11-19,UPI,Delivered,South
+191,45.0,2025-07-11,Debit Card,Shipped,West
+192,286.0,2024-12-10,Cash on Delivery,Shipped,North
+193,14.0,2025-01-29,Credit Card,Returned,Central
+194,48.0,2024-10-02,Cash on Delivery,Returned,West
+195,7.0,2025-09-07,UPI,Shipped,West
+196,399.0,2025-12-16,Credit Card,Cancelled,Central
+197,267.0,2025-03-10,Debit Card,Shipped,South
+198,72.0,2025-01-15,UPI,Returned,East
+199,-1.0,2024-11-28,Debit Card,Delivered,South
+200,223.0,2024-12-27,UPI,Shipped,East
+201,248.0,2024-12-04,Credit Card,Returned,East
+202,484.0,2025-05-12,Debit Card,Shipped,Central
+203,316.0,2025-11-14,Debit Card,Shipped,North
+204,70.0,2026-02-12,UPI,Delivered,West
+205,-1.0,2026-04-30,Cash on Delivery,Shipped,East
+206,-1.0,2024-11-03,UPI,Shipped,Central
+207,70.0,2025-12-30,UPI,Returned,Central
+208,486.0,2025-01-29,Debit Card,Shipped,East
+209,91.0,2025-06-22,Net Banking,Returned,East
+210,-1.0,2026-04-26,Net Banking,Cancelled,East
+211,193.0,2025-04-17,UPI,Shipped,East
+212,59.0,2026-02-14,Cash on Delivery,Cancelled,Central
+213,280.0,2024-10-31,Debit Card,Delivered,West
+214,483.0,2025-08-13,Debit Card,Shipped,East
+215,426.0,2026-01-10,Credit Card,Shipped,West
+216,72.0,2025-08-10,UPI,Cancelled,East
+217,338.0,2025-08-11,Debit Card,Shipped,West
+218,38.0,2025-01-14,Net Banking,Shipped,Central
+219,206.0,2025-11-05,Cash on Delivery,Shipped,Central
+220,19.0,2024-12-07,UPI,Delivered,North
+221,394.0,2025-12-19,Debit Card,Returned,South
+222,332.0,2026-05-13,Cash on Delivery,Delivered,Central
+223,331.0,2025-06-19,Net Banking,Returned,West
+224,-1.0,2024-08-21,Credit Card,Delivered,East
+225,-1.0,2025-02-09,Cash on Delivery,Cancelled,West
+226,192.0,2024-09-06,Net Banking,Shipped,Central
+227,354.0,2024-11-11,Cash on Delivery,Cancelled,East
+228,13.0,2025-10-23,Net Banking,Delivered,East
+229,213.0,2025-11-07,Credit Card,Delivered,South
+230,179.0,2024-12-07,UPI,Returned,West
+231,-1.0,2024-11-16,Debit Card,Shipped,East
+232,244.0,2025-12-05,Credit Card,Shipped,West
+233,-1.0,2025-09-06,Credit Card,Returned,North
+234,415.0,2024-09-03,Credit Card,Delivered,East
+235,332.0,2026-06-26,Credit Card,Cancelled,South
+236,265.0,2025-10-22,Debit Card,Cancelled,East
+237,-1.0,2024-11-26,Net Banking,Shipped,South
+238,-1.0,2024-09-16,Net Banking,Cancelled,South
+239,328.0,2024-12-11,Net Banking,Shipped,North
+240,378.0,2025-02-20,Cash on Delivery,Cancelled,West
+241,304.0,2026-07-21,Net Banking,Shipped,North
+242,361.0,2024-12-21,Debit Card,Cancelled,East
+243,386.0,2025-09-09,Credit Card,Delivered,Central
+244,96.0,2025-06-14,UPI,Returned,South
+245,235.0,2025-11-12,Credit Card,Returned,West
+246,271.0,2025-10-15,UPI,Shipped,Central
+247,-1.0,2025-12-12,Cash on Delivery,Delivered,East
+248,181.0,2024-08-18,Net Banking,Cancelled,East
+249,471.0,2026-06-17,Cash on Delivery,Delivered,South
+250,161.0,2026-02-13,Credit Card,Cancelled,East
+251,60.0,2026-02-20,Debit Card,Returned,South
+252,262.0,2025-12-30,Net Banking,Shipped,Central
+253,71.0,2026-05-03,Cash on Delivery,Shipped,West
+254,96.0,2025-03-12,Net Banking,Cancelled,Central
+255,86.0,2024-10-09,Net Banking,Returned,South
+256,96.0,2025-01-19,UPI,Shipped,Central
+257,28.0,2025-07-18,UPI,Delivered,West
+258,70.0,2025-11-18,Debit Card,Shipped,Central
+259,259.0,2025-08-05,Net Banking,Shipped,West
+260,-1.0,2026-06-08,Net Banking,Shipped,South
+261,43.0,2025-08-13,Cash on Delivery,Delivered,South
+262,150.0,2024-12-14,Credit Card,Returned,South
+263,276.0,2025-01-21,UPI,Cancelled,West
+264,-1.0,2026-05-10,Net Banking,Delivered,Central
+265,59.0,2025-06-19,UPI,Returned,Central
+266,422.0,2025-11-13,Credit Card,Shipped,Central
+267,112.0,2024-11-22,Net Banking,Delivered,South
+268,153.0,2026-04-13,Credit Card,Shipped,East
+269,-1.0,2025-10-30,Credit Card,Shipped,North
+270,398.0,2026-05-03,Debit Card,Cancelled,Central
+271,353.0,2026-03-23,UPI,Shipped,South
+272,316.0,2024-12-23,Debit Card,Cancelled,South
+273,-1.0,2025-12-01,Credit Card,Returned,Central
+274,144.0,2025-12-29,Cash on Delivery,Cancelled,East
+275,361.0,2025-09-04,UPI,Returned,Central
+276,137.0,2025-02-25,Cash on Delivery,Delivered,South
+277,-1.0,2024-12-12,Net Banking,Delivered,East
+278,444.0,2026-02-17,Debit Card,Cancelled,South
+279,-1.0,2026-01-18,UPI,Cancelled,West
+280,251.0,2025-04-27,Debit Card,Returned,West
+281,193.0,2026-07-21,Net Banking,Delivered,North
+282,207.0,2025-07-22,Cash on Delivery,Returned,East
+283,233.0,2025-11-10,Net Banking,Returned,Central
+284,-1.0,2025-11-05,Credit Card,Shipped,East
+285,436.0,2024-09-26,Credit Card,Shipped,South
+286,496.0,2025-01-29,Net Banking,Cancelled,West
+287,138.0,2025-05-24,UPI,Returned,East
+288,281.0,2025-05-30,Cash on Delivery,Cancelled,Central
+289,-1.0,2024-11-14,Net Banking,Returned,North
+290,24.0,2024-10-27,Credit Card,Shipped,North
+291,64.0,2024-08-16,Debit Card,Shipped,West
+292,1.0,2025-01-08,Net Banking,Cancelled,South
+293,452.0,2025-09-14,UPI,Cancelled,East
+294,48.0,2026-06-02,UPI,Returned,North
+295,191.0,2026-07-11,Debit Card,Delivered,West
+296,321.0,2025-08-30,UPI,Cancelled,West
+297,336.0,2026-01-17,Credit Card,Delivered,North
+298,110.0,2025-06-26,Net Banking,Delivered,South
+299,304.0,2026-05-07,Debit Card,Shipped,North
+300,-1.0,2024-11-28,UPI,Delivered,West
+301,356.0,2025-11-17,Debit Card,Shipped,North
+302,118.0,2024-10-17,Net Banking,Delivered,North
+303,53.0,2024-12-19,UPI,Returned,East
+304,71.0,2025-08-08,Net Banking,Cancelled,South
+305,36.0,2026-07-05,Cash on Delivery,Delivered,Central
+306,333.0,2025-11-24,Debit Card,Shipped,East
+307,-1.0,2025-11-12,Debit Card,Cancelled,West
+308,-1.0,2024-09-03,Net Banking,Cancelled,North
+309,460.0,2026-06-16,Credit Card,Cancelled,North
+310,302.0,2026-04-04,Net Banking,Returned,West
+311,162.0,2025-09-20,Debit Card,Cancelled,East
+312,331.0,2025-08-29,Credit Card,Cancelled,Central
+313,308.0,2026-03-11,Cash on Delivery,Returned,North
+314,435.0,2024-11-03,UPI,Cancelled,Central
+315,311.0,2024-10-15,Cash on Delivery,Cancelled,West
+316,152.0,2025-08-13,Credit Card,Cancelled,West
+317,-1.0,2025-12-29,Credit Card,Cancelled,West
+318,327.0,2024-11-13,Cash on Delivery,Delivered,Central
+319,456.0,2026-07-05,Credit Card,Returned,East
+320,68.0,2025-11-15,Net Banking,Shipped,East
+321,280.0,2025-09-26,Debit Card,Shipped,North
+322,-1.0,2026-05-08,Cash on Delivery,Delivered,North
+323,135.0,2024-08-04,Debit Card,Delivered,North
+324,486.0,2026-07-01,Net Banking,Returned,Central
+325,-1.0,2026-08-02,Net Banking,Shipped,West
+326,43.0,2026-03-28,Cash on Delivery,Cancelled,East
+327,-1.0,2026-01-13,UPI,Delivered,Central
+328,472.0,2025-12-21,Debit Card,Cancelled,Central
+329,168.0,2025-07-05,Net Banking,Delivered,East
+330,-1.0,2025-09-13,Net Banking,Cancelled,North
+331,126.0,2025-06-26,Credit Card,Shipped,North
+332,233.0,2025-05-18,Cash on Delivery,Delivered,East
+333,342.0,2026-06-14,Debit Card,Delivered,North
+334,363.0,2024-09-06,Debit Card,Delivered,South
+335,255.0,2026-01-27,UPI,Returned,South
+336,191.0,2025-09-19,Debit Card,Returned,North
+337,395.0,2025-07-03,Credit Card,Returned,West
+338,140.0,2025-01-29,Cash on Delivery,Delivered,East
+339,365.0,2026-08-02,Cash on Delivery,Delivered,West
+340,234.0,2026-04-19,Cash on Delivery,Returned,North
+341,-1.0,2025-08-13,Cash on Delivery,Cancelled,East
+342,81.0,2026-04-09,UPI,Delivered,Central
+343,346.0,2026-03-24,Credit Card,Cancelled,Central
+344,2.0,2025-05-27,Credit Card,Delivered,South
+345,24.0,2025-05-03,Net Banking,Returned,West
+346,-1.0,2025-11-04,Debit Card,Cancelled,North
+347,-1.0,2026-04-20,Net Banking,Cancelled,East
+348,128.0,2026-03-02,Net Banking,Returned,East
+349,423.0,2026-07-10,Credit Card,Returned,North
+350,258.0,2026-03-18,Credit Card,Cancelled,South
+351,412.0,2026-05-16,Cash on Delivery,Delivered,West
+352,-1.0,2026-01-27,Net Banking,Returned,East
+353,168.0,2025-10-25,Credit Card,Shipped,North
+354,-1.0,2024-10-18,Debit Card,Returned,Central
+355,402.0,2025-06-30,UPI,Cancelled,West
+356,189.0,2024-11-15,Cash on Delivery,Shipped,South
+357,-1.0,2025-02-17,Cash on Delivery,Cancelled,South
+358,4.0,2025-08-09,Net Banking,Delivered,South
+359,278.0,2026-03-21,UPI,Delivered,East
+360,1.0,2025-01-31,Net Banking,Returned,North
+361,-1.0,2026-07-11,Cash on Delivery,Cancelled,West
+362,252.0,2026-06-02,Credit Card,Cancelled,East
+363,-1.0,2024-10-08,Credit Card,Cancelled,Central
+364,212.0,2025-03-12,UPI,Shipped,North
+365,298.0,2025-11-11,Credit Card,Cancelled,West
+366,-1.0,2026-06-16,Cash on Delivery,Delivered,West
+367,340.0,2025-09-30,Debit Card,Cancelled,East
+368,134.0,2025-06-17,UPI,Shipped,East
+369,163.0,2025-02-20,Net Banking,Returned,South
+370,39.0,2024-12-28,Debit Card,Cancelled,Central
+371,56.0,2024-08-08,Debit Card,Delivered,South
+372,231.0,2026-02-05,Net Banking,Returned,West
+373,62.0,2026-03-04,Cash on Delivery,Returned,South
+374,232.0,2026-04-09,UPI,Shipped,East
+375,437.0,2024-08-09,Credit Card,Delivered,South
+376,-1.0,2025-10-26,UPI,Delivered,South
+377,428.0,2025-09-13,UPI,Cancelled,North
+378,-1.0,2024-11-03,Debit Card,Returned,West
+379,263.0,2025-09-11,Credit Card,Returned,East
+380,-1.0,2024-08-09,Debit Card,Delivered,West
+381,438.0,2025-05-22,Net Banking,Cancelled,North
+382,237.0,2025-12-25,Credit Card,Cancelled,North
+383,7.0,2025-01-10,Credit Card,Cancelled,South
+384,102.0,2026-01-20,Net Banking,Returned,North
+385,299.0,2026-04-20,Cash on Delivery,Returned,North
+386,12.0,2025-04-06,Credit Card,Cancelled,West
+387,415.0,2025-06-17,Debit Card,Delivered,East
+388,-1.0,2025-05-12,Credit Card,Shipped,North
+389,87.0,2024-10-25,Cash on Delivery,Shipped,West
+390,-1.0,2024-12-02,Credit Card,Shipped,West
+391,-1.0,2025-06-30,UPI,Cancelled,South
+392,141.0,2025-12-23,UPI,Shipped,South
+393,18.0,2025-11-01,Cash on Delivery,Cancelled,East
+394,256.0,2025-02-17,Net Banking,Shipped,North
+395,45.0,2025-02-22,UPI,Shipped,South
+396,215.0,2026-05-30,Debit Card,Cancelled,Central
+397,407.0,2025-09-24,Credit Card,Shipped,East
+398,246.0,2025-06-28,Cash on Delivery,Shipped,East
+399,-1.0,2025-10-16,Cash on Delivery,Returned,West
+400,-1.0,2025-05-15,Debit Card,Delivered,East
+401,306.0,2025-11-22,Debit Card,Delivered,East
+402,30.0,2025-03-06,Net Banking,Returned,Central
+403,120.0,2026-01-14,Debit Card,Delivered,South
+404,337.0,2025-06-08,Debit Card,Returned,Central
+405,418.0,2026-03-13,Credit Card,Cancelled,Central
+406,434.0,2025-01-09,Net Banking,Returned,South
+407,-1.0,2025-06-20,Debit Card,Returned,East
+408,468.0,2025-10-06,Cash on Delivery,Delivered,East
+409,486.0,2026-04-04,Cash on Delivery,Cancelled,Central
+410,486.0,2025-10-11,Debit Card,Shipped,Central
+411,159.0,2025-08-13,Debit Card,Shipped,North
+412,47.0,2024-12-20,Credit Card,Cancelled,Central
+413,-1.0,2025-05-18,Credit Card,Shipped,North
+414,-1.0,2025-10-12,Cash on Delivery,Cancelled,South
+415,175.0,2025-10-09,Debit Card,Returned,North
+416,12.0,2025-08-14,Debit Card,Cancelled,North
+417,434.0,2025-02-17,Cash on Delivery,Returned,North
+418,192.0,2025-03-30,Net Banking,Delivered,East
+419,155.0,2025-10-26,UPI,Cancelled,South
+420,375.0,2025-04-28,Net Banking,Shipped,East
+421,90.0,2026-03-28,Cash on Delivery,Returned,South
+422,341.0,2026-02-02,Cash on Delivery,Cancelled,West
+423,158.0,2025-06-09,UPI,Cancelled,South
+424,374.0,2026-02-26,Credit Card,Shipped,Central
+425,17.0,2024-11-19,Debit Card,Returned,Central
+426,114.0,2026-05-30,Cash on Delivery,Delivered,West
+427,73.0,2026-06-05,UPI,Delivered,South
+428,178.0,2025-12-29,UPI,Cancelled,North
+429,421.0,2024-11-04,UPI,Shipped,North
+430,136.0,2026-03-07,Debit Card,Cancelled,North
+431,-1.0,2025-01-29,UPI,Delivered,North
+432,25.0,2025-07-16,Net Banking,Shipped,West
+433,497.0,2026-04-04,Debit Card,Shipped,West
+434,-1.0,2026-01-29,Net Banking,Returned,Central
+435,193.0,2024-12-07,Credit Card,Shipped,Central
+436,334.0,2024-10-20,Debit Card,Cancelled,West
+437,38.0,2025-01-17,Credit Card,Returned,North
+438,164.0,2025-09-02,UPI,Delivered,North
+439,176.0,2025-06-11,Debit Card,Shipped,South
+440,-1.0,2026-04-06,Credit Card,Delivered,East
+441,305.0,2025-04-23,Cash on Delivery,Shipped,North
+442,-1.0,2026-04-18,Debit Card,Shipped,South
+443,28.0,2025-10-05,Credit Card,Returned,South
+444,499.0,2025-11-23,Debit Card,Shipped,Central
+445,-1.0,2026-01-27,Cash on Delivery,Returned,East
+446,153.0,2026-01-17,Debit Card,Delivered,North
+447,202.0,2026-02-03,Cash on Delivery,Shipped,South
+448,28.0,2024-09-13,UPI,Delivered,West
+449,45.0,2024-12-06,UPI,Shipped,South
+450,-1.0,2025-06-02,Credit Card,Cancelled,South
+451,-1.0,2025-12-10,UPI,Delivered,West
+452,-1.0,2024-08-08,Credit Card,Returned,West
+453,242.0,2026-04-20,Net Banking,Returned,North
+454,329.0,2024-10-13,Cash on Delivery,Shipped,South
+455,190.0,2026-05-05,Net Banking,Returned,South
+456,229.0,2024-11-24,Credit Card,Returned,West
+457,239.0,2025-08-05,UPI,Cancelled,East
+458,289.0,2026-07-24,Credit Card,Cancelled,North
+459,44.0,2025-11-13,UPI,Shipped,Central
+460,117.0,2025-07-08,Cash on Delivery,Delivered,West
+461,420.0,2024-10-11,Cash on Delivery,Shipped,Central
+462,352.0,2024-09-22,Net Banking,Cancelled,West
+463,154.0,2025-02-24,Credit Card,Shipped,North
+464,258.0,2025-01-23,Cash on Delivery,Cancelled,North
+465,487.0,2025-05-19,Net Banking,Cancelled,South
+466,498.0,2024-10-05,Debit Card,Cancelled,South
+467,22.0,2025-11-20,Net Banking,Delivered,West
+468,104.0,2024-09-02,Debit Card,Returned,East
+469,467.0,2026-02-17,Credit Card,Delivered,West
+470,285.0,2025-05-29,Net Banking,Returned,East
+471,-1.0,2026-07-27,Net Banking,Delivered,Central
+472,301.0,2025-06-11,Cash on Delivery,Shipped,North
+473,213.0,2025-11-23,Debit Card,Cancelled,Central
+474,302.0,2025-12-26,Cash on Delivery,Delivered,North
+475,289.0,2025-09-12,Credit Card,Returned,Central
+476,451.0,2025-03-14,UPI,Shipped,East
+477,197.0,2026-02-07,Net Banking,Shipped,North
+478,89.0,2025-11-11,UPI,Shipped,South
+479,317.0,2024-09-17,Cash on Delivery,Shipped,North
+480,203.0,2026-03-27,UPI,Cancelled,North
+481,382.0,2026-05-03,Net Banking,Returned,East
+482,11.0,2024-12-18,UPI,Returned,East
+483,144.0,2025-12-14,Net Banking,Delivered,South
+484,69.0,2025-08-22,UPI,Shipped,East
+485,-1.0,2025-07-10,Net Banking,Delivered,South
+486,227.0,2024-08-12,Debit Card,Shipped,West
+487,389.0,2025-01-07,Cash on Delivery,Returned,North
+488,264.0,2026-05-26,Debit Card,Delivered,East
+489,364.0,2025-12-27,Cash on Delivery,Shipped,South
+490,400.0,2026-07-27,Cash on Delivery,Delivered,South
+491,99.0,2026-04-20,Debit Card,Delivered,South
+492,17.0,2025-09-10,Net Banking,Delivered,East
+493,-1.0,2025-03-14,Debit Card,Returned,East
+494,-1.0,2025-01-02,Net Banking,Shipped,North
+495,349.0,2024-08-30,Credit Card,Cancelled,East
+496,251.0,2026-04-04,Cash on Delivery,Shipped,South
+497,492.0,2025-11-12,Net Banking,Returned,East
+498,84.0,2025-09-04,UPI,Delivered,East
+499,15.0,2025-09-08,Net Banking,Delivered,South
+500,438.0,2026-01-28,Cash on Delivery,Cancelled,South

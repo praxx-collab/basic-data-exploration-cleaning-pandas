@@ -1,0 +1,501 @@
+product_id,product_name,category,subcategory,cost_price
+1,Smartwatch,Electronics,Wearables,4373.62
+2,Cricket Bat,Sports,Outdoor,1077.91
+3,Yoga Mat,Sports,Fitness,1595.44
+4,Jeans,Fashion,Clothing,215.96
+5,Sneakers,Fashion,Footwear,1708.48
+6,Tablet,Electronics,Mobiles,1820.62
+7,Novel,Books,Literature,3429.64
+8,Biography,Books,Literature,4702.26
+9,Tablet,Electronics,Mobiles,974.98
+10,Mixer,Home,Kitchen,631.17
+11,  YOGA MAT  ,Sports,Fitness,3669.87
+12,Cookware Set,Home,Cookware,3070.42
+13,Programming Book,Books,Education,1987.46
+14,Science Book,Books,Education,1348.14
+15,Football,Sports,Outdoor,2647.61
+16,Science Book,Books,Education,1884.69
+17,Tablet,Electronics,Mobiles,3153.46
+18,Tablet,Electronics,Mobiles,2584.9
+19,Yoga Mat,Sports,Fitness,2071.76
+20,Vacuum Cleaner,Home,Appliances,723.71
+21,Dumbbells,Sports,Fitness,3418.86
+22,Hoodie,Fashion,Clothing,2888.62
+23,Tennis Racket,Sports,Outdoor,4185.25
+24,Coffee Maker,Home,Kitchen,1129.9
+25,Comics,Books,Entertainment,3308.06
+26,Dumbbells,Sports,Fitness,2266.58
+27,Hoodie,Fashion,Clothing,2418.61
+28,T-Shirt,Fashion,Clothing,1490.55
+29,Biography,Books,Literature,557.6
+30,Jacket,Fashion,Outerwear,1200.74
+31,Jeans,Fashion,Clothing,219.68
+32,Sneakers,Fashion,Footwear,3095.24
+33,Smartwatch,Electronics,Wearables,2130.76
+34,Science Book,Books,Education,3619.89
+35,Dumbbells,Sports,Fitness,2058.3
+36,T-Shirt,Fashion,Clothing,4474.03
+37,Smartwatch,Electronics,Wearables,1172.32
+38,Novel,Books,Literature,346.07
+39,T-Shirt,Fashion,Clothing,2336.66
+40,  TENNIS RACKET  ,Sports,Outdoor,4940.67
+41,Biography,Books,Literature,4755.19
+42,  TENNIS RACKET  ,Sports,Outdoor,4093.53
+43,Novel,Books,Literature,4169.79
+44,Novel,Books,Literature,4496.32
+45,Dumbbells,Sports,Fitness,1370.04
+46,Jacket,Fashion,Outerwear,3852.49
+47,Novel,Books,Literature,3171.07
+48,Cookware Set,Home,Cookware,479.67
+49,Microwave,Home,Kitchen,1431.4
+50,Vacuum Cleaner,Home,Appliances,494.83
+51,Jeans,Fashion,Clothing,1976.87
+52,Jeans,Fashion,Clothing,414.72
+53,Yoga Mat,Sports,Fitness,2758.79
+54,Football,Sports,Outdoor,1113.49
+55,Dumbbells,Sports,Fitness,4533.71
+56,Programming Book,Books,Education,4297.99
+57,Novel,Books,Literature,2437.2
+58,Coffee Maker,Home,Kitchen,3792.03
+59,  TENNIS RACKET  ,Sports,Outdoor,3762.83
+60,Comics,Books,Entertainment,4499.28
+61,Cricket Bat,Sports,Outdoor,1437.38
+62,Football,Sports,Outdoor,2005.4
+63,Cricket Bat,Sports,Outdoor,4218.48
+64,Hoodie,Fashion,Clothing,2717.21
+65,Tennis Racket,Sports,Outdoor,2865.52
+66,Laptop,Electronics,Computers,3249.47
+67,Sneakers,Fashion,Footwear,990.47
+68,Cookware Set,Home,Cookware,1704.03
+69,Yoga Mat,Sports,Fitness,1753.75
+70,Yoga Mat,Sports,Fitness,3784.85
+71,Yoga Mat,Sports,Fitness,4191.06
+72,Football,Sports,Outdoor,3770.22
+73,Tablet,Electronics,Mobiles,1198.69
+74,Laptop,Electronics,Computers,3795.74
+75,Jeans,Fashion,Clothing,4212.22
+76,Science Book,Books,Education,1268.87
+77,Football,Sports,Outdoor,2863.45
+78,Sneakers,Fashion,Footwear,3527.38
+79,Microwave,Home,Kitchen,3068.87
+80,Smartphone,Electronics,Mobiles,4827.13
+81,Headphones,Electronics,Audio,225.82
+82,Vacuum Cleaner,Home,Appliances,3419.0
+83,Dumbbells,Sports,Fitness,4713.21
+84,T-Shirt,Fashion,Clothing,3001.28
+85,T-Shirt,Fashion,Clothing,3516.25
+86,Vacuum Cleaner,Home,Appliances,4047.09
+87,Programming Book,Books,Education,1801.3
+88,Yoga Mat,Sports,Fitness,437.89
+89,  MIXER  ,Home,Kitchen,4262.92
+90,Football,Sports,Outdoor,2224.26
+91,Cookware Set,Home,Cookware,3565.81
+92,Cricket Bat,Sports,Outdoor,3695.6
+93,Vacuum Cleaner,Home,Appliances,4060.18
+94,Novel,Books,Literature,2377.88
+95,Biography,Books,Literature,1679.29
+96,T-Shirt,Fashion,Clothing,1466.75
+97,Cricket Bat,Sports,Outdoor,3777.33
+98,Comics,Books,Entertainment,3374.12
+99,Mixer,Home,Kitchen,2522.1
+100,Microwave,Home,Kitchen,2488.99
+101,Coffee Maker,Home,Kitchen,1767.66
+102,Biography,Books,Literature,2823.38
+103,Science Book,Books,Education,519.5
+104,Dumbbells,Sports,Fitness,2820.36
+105,Sneakers,Fashion,Footwear,3264.92
+106,Dumbbells,Sports,Fitness,3985.37
+107,Tablet,Electronics,Mobiles,1185.82
+108,  JACKET  ,Fashion,Outerwear,3353.4
+109,Cookware Set,Home,Cookware,2812.02
+110,Cookware Set,Home,Cookware,4983.49
+111,Biography,Books,Literature,1823.87
+112,Yoga Mat,Sports,Fitness,1602.45
+113,T-Shirt,Fashion,Clothing,3634.29
+114,Mixer,Home,Kitchen,3740.12
+115,Jeans,Fashion,Clothing,1160.28
+116,Yoga Mat,Sports,Fitness,3650.47
+117,Comics,Books,Entertainment,1486.69
+118,Smartphone,Electronics,Mobiles,1551.61
+119,Microwave,Home,Kitchen,1581.11
+120,Science Book,Books,Education,1444.13
+121,Headphones,Electronics,Audio,1531.47
+122,Sneakers,Fashion,Footwear,602.68
+123,  HEADPHONES  ,Electronics,Audio,1493.26
+124,Dumbbells,Sports,Fitness,1769.46
+125,Tablet,Electronics,Mobiles,4711.21
+126,Football,Sports,Outdoor,4128.37
+127,Dumbbells,Sports,Fitness,463.0
+128,  SMARTPHONE  ,Electronics,Mobiles,831.07
+129,Biography,Books,Literature,517.39
+130,T-Shirt,Fashion,Clothing,2834.56
+131,Tennis Racket,Sports,Outdoor,3021.02
+132,Science Book,Books,Education,3900.9
+133,Dumbbells,Sports,Fitness,4551.67
+134,Vacuum Cleaner,Home,Appliances,4951.15
+135,Vacuum Cleaner,Home,Appliances,3143.03
+136,Programming Book,Books,Education,4743.19
+137,Jeans,Fashion,Clothing,1396.77
+138,Smartphone,Electronics,Mobiles,1275.34
+139,Programming Book,Books,Education,867.01
+140,Dumbbells,Sports,Fitness,3477.92
+141,Yoga Mat,Sports,Fitness,259.94
+142,Coffee Maker,Home,Kitchen,3544.64
+143,Football,Sports,Outdoor,3468.19
+144,Vacuum Cleaner,Home,Appliances,3339.8
+145,Sneakers,Fashion,Footwear,662.4
+146,Jeans,Fashion,Clothing,4551.22
+147,T-Shirt,Fashion,Clothing,392.23
+148,Vacuum Cleaner,Home,Appliances,3769.89
+149,Biography,Books,Literature,2251.85
+150,Yoga Mat,Sports,Fitness,3528.7
+151,Vacuum Cleaner,Home,Appliances,2745.91
+152,Football,Sports,Outdoor,3030.38
+153,Yoga Mat,Sports,Fitness,3058.2
+154,Laptop,Electronics,Computers,1221.73
+155,Comics,Books,Entertainment,4758.85
+156,Vacuum Cleaner,Home,Appliances,297.14
+157,Sneakers,Fashion,Footwear,2642.92
+158,Yoga Mat,Sports,Fitness,989.3
+159,Novel,Books,Literature,3210.45
+160,Football,Sports,Outdoor,2403.05
+161,Yoga Mat,Sports,Fitness,1673.19
+162,Smartphone,Electronics,Mobiles,1716.04
+163,Yoga Mat,Sports,Fitness,3346.66
+164,Tennis Racket,Sports,Outdoor,279.82
+165,Tablet,Electronics,Mobiles,1336.75
+166,Smartwatch,Electronics,Wearables,4338.06
+167,Headphones,Electronics,Audio,2363.68
+168,Smartphone,Electronics,Mobiles,2640.35
+169,Novel,Books,Literature,3164.5
+170,Smartphone,Electronics,Mobiles,1408.58
+171,Jacket,Fashion,Outerwear,2246.77
+172,Football,Sports,Outdoor,241.46
+173,Science Book,Books,Education,3577.94
+174,Vacuum Cleaner,Home,Appliances,167.0
+175,Football,Sports,Outdoor,1201.03
+176,Smartwatch,Electronics,Wearables,4740.6
+177,Sneakers,Fashion,Footwear,4670.0
+178,Vacuum Cleaner,Home,Appliances,3556.52
+179,Dumbbells,Sports,Fitness,4903.2
+180,Sneakers,Fashion,Footwear,2801.2
+181,  CRICKET BAT  ,Sports,Outdoor,4617.15
+182,Science Book,Books,Education,4333.73
+183,Cookware Set,Home,Cookware,1765.39
+184,Biography,Books,Literature,4120.69
+185,Coffee Maker,Home,Kitchen,4203.63
+186,Novel,Books,Literature,4339.78
+187,Tennis Racket,Sports,Outdoor,2473.27
+188,Vacuum Cleaner,Home,Appliances,3838.08
+189,Dumbbells,Sports,Fitness,4670.98
+190,Jeans,Fashion,Clothing,2901.81
+191,Sneakers,Fashion,Footwear,313.87
+192,Dumbbells,Sports,Fitness,1991.79
+193,  SNEAKERS  ,Fashion,Footwear,4827.64
+194,Hoodie,Fashion,Clothing,4830.23
+195,Mixer,Home,Kitchen,4383.53
+196,Football,Sports,Outdoor,2677.16
+197,Football,Sports,Outdoor,3639.97
+198,Cricket Bat,Sports,Outdoor,466.66
+199,Coffee Maker,Home,Kitchen,3153.97
+200,Football,Sports,Outdoor,4273.65
+201,Novel,Books,Literature,4775.28
+202,Tennis Racket,Sports,Outdoor,275.91
+203,Smartphone,Electronics,Mobiles,3192.69
+204,Microwave,Home,Kitchen,3759.16
+205,Football,Sports,Outdoor,3825.81
+206,Smartwatch,Electronics,Wearables,915.19
+207,Mixer,Home,Kitchen,325.36
+208,Tablet,Electronics,Mobiles,1856.47
+209,Cricket Bat,Sports,Outdoor,1296.57
+210,Tennis Racket,Sports,Outdoor,3440.82
+211,Jeans,Fashion,Clothing,957.84
+212,Novel,Books,Literature,3136.58
+213,Sneakers,Fashion,Footwear,4572.86
+214,Jeans,Fashion,Clothing,2359.63
+215,Cookware Set,Home,Cookware,1351.1
+216,Smartwatch,Electronics,Wearables,4515.93
+217,Science Book,Books,Education,461.92
+218,Vacuum Cleaner,Home,Appliances,1565.86
+219,Yoga Mat,Sports,Fitness,2338.5
+220,Microwave,Home,Kitchen,4996.93
+221,Football,Sports,Outdoor,1262.31
+222,Biography,Books,Literature,2916.58
+223,Mixer,Home,Kitchen,4891.93
+224,Yoga Mat,Sports,Fitness,139.68
+225,  HEADPHONES  ,Electronics,Audio,3751.34
+226,Microwave,Home,Kitchen,3074.62
+227,Microwave,Home,Kitchen,3219.43
+228,Biography,Books,Literature,3421.05
+229,T-Shirt,Fashion,Clothing,4526.68
+230,Tablet,Electronics,Mobiles,3964.19
+231,Headphones,Electronics,Audio,1887.82
+232,T-Shirt,Fashion,Clothing,4557.18
+233,Cookware Set,Home,Cookware,960.64
+234,Hoodie,Fashion,Clothing,4394.66
+235,Vacuum Cleaner,Home,Appliances,2558.79
+236,Microwave,Home,Kitchen,1359.15
+237,Yoga Mat,Sports,Fitness,3758.14
+238,Mixer,Home,Kitchen,2394.82
+239,Smartphone,Electronics,Mobiles,3795.34
+240,Sneakers,Fashion,Footwear,4839.62
+241,Biography,Books,Literature,542.48
+242,  FOOTBALL  ,Sports,Outdoor,1395.85
+243,  SMARTWATCH  ,Electronics,Wearables,1906.07
+244,Vacuum Cleaner,Home,Appliances,1967.02
+245,Mixer,Home,Kitchen,3406.7
+246,Football,Sports,Outdoor,3135.78
+247,Biography,Books,Literature,4584.75
+248,T-Shirt,Fashion,Clothing,3213.48
+249,Yoga Mat,Sports,Fitness,3281.27
+250,Smartphone,Electronics,Mobiles,322.2
+251,Tablet,Electronics,Mobiles,4980.04
+252,Laptop,Electronics,Computers,1250.52
+253,Science Book,Books,Education,2004.36
+254,Vacuum Cleaner,Home,Appliances,2153.72
+255,Sneakers,Fashion,Footwear,3309.12
+256,Tennis Racket,Sports,Outdoor,2099.77
+257,  MIXER  ,Home,Kitchen,3482.38
+258,Sneakers,Fashion,Footwear,2279.01
+259,Jacket,Fashion,Outerwear,586.84
+260,  VACUUM CLEANER  ,Home,Appliances,4518.31
+261,Mixer,Home,Kitchen,2050.88
+262,T-Shirt,Fashion,Clothing,4750.15
+263,Football,Sports,Outdoor,3347.57
+264,  PROGRAMMING BOOK  ,Books,Education,347.83
+265,Microwave,Home,Kitchen,4945.22
+266,Science Book,Books,Education,436.19
+267,Science Book,Books,Education,2973.28
+268,Jacket,Fashion,Outerwear,3894.41
+269,Programming Book,Books,Education,1458.65
+270,Jeans,Fashion,Clothing,2747.06
+271,T-Shirt,Fashion,Clothing,3339.18
+272,Smartphone,Electronics,Mobiles,172.82
+273,Hoodie,Fashion,Clothing,1686.48
+274,Jacket,Fashion,Outerwear,356.76
+275,Tennis Racket,Sports,Outdoor,656.88
+276,Smartwatch,Electronics,Wearables,2296.55
+277,Vacuum Cleaner,Home,Appliances,3008.96
+278,Tennis Racket,Sports,Outdoor,1185.59
+279,Programming Book,Books,Education,3663.49
+280,Biography,Books,Literature,2344.41
+281,Laptop,Electronics,Computers,4993.08
+282,Dumbbells,Sports,Fitness,3461.88
+283,Dumbbells,Sports,Fitness,460.1
+284,Tablet,Electronics,Mobiles,3080.66
+285,Smartphone,Electronics,Mobiles,1447.58
+286,  COMICS  ,Books,Entertainment,3589.55
+287,Tennis Racket,Sports,Outdoor,2699.73
+288,Tennis Racket,Sports,Outdoor,3066.59
+289,Laptop,Electronics,Computers,4278.68
+290,Science Book,Books,Education,2207.34
+291,  SNEAKERS  ,Fashion,Footwear,1760.76
+292,Dumbbells,Sports,Fitness,2138.35
+293,Tablet,Electronics,Mobiles,2191.14
+294,Coffee Maker,Home,Kitchen,4772.6
+295,Football,Sports,Outdoor,547.0
+296,Laptop,Electronics,Computers,2216.19
+297,  MICROWAVE  ,Home,Kitchen,2826.22
+298,Comics,Books,Entertainment,2852.25
+299,Smartwatch,Electronics,Wearables,1832.63
+300,Football,Sports,Outdoor,4845.15
+301,Biography,Books,Literature,1823.07
+302,Comics,Books,Entertainment,1142.42
+303,Cricket Bat,Sports,Outdoor,4251.65
+304,Vacuum Cleaner,Home,Appliances,1901.05
+305,Vacuum Cleaner,Home,Appliances,1208.18
+306,Tennis Racket,Sports,Outdoor,4875.28
+307,Comics,Books,Entertainment,3407.39
+308,Programming Book,Books,Education,3084.08
+309,Mixer,Home,Kitchen,984.04
+310,Coffee Maker,Home,Kitchen,1820.01
+311,Jeans,Fashion,Clothing,2874.97
+312,Football,Sports,Outdoor,795.19
+313,  LAPTOP  ,Electronics,Computers,3755.95
+314,Sneakers,Fashion,Footwear,2157.18
+315,Microwave,Home,Kitchen,1913.26
+316,Vacuum Cleaner,Home,Appliances,3021.5
+317,  SMARTPHONE  ,Electronics,Mobiles,871.31
+318,Programming Book,Books,Education,3402.45
+319,Cookware Set,Home,Cookware,3343.5
+320,Tennis Racket,Sports,Outdoor,2266.02
+321,Microwave,Home,Kitchen,3799.22
+322,Tablet,Electronics,Mobiles,2206.58
+323,Vacuum Cleaner,Home,Appliances,2484.5
+324,  MIXER  ,Home,Kitchen,1180.54
+325,  PROGRAMMING BOOK  ,Books,Education,137.67
+326,Microwave,Home,Kitchen,3860.01
+327,Coffee Maker,Home,Kitchen,1707.8
+328,Smartwatch,Electronics,Wearables,3760.37
+329,Jeans,Fashion,Clothing,1963.02
+330,Hoodie,Fashion,Clothing,2837.75
+331,Mixer,Home,Kitchen,2045.65
+332,Smartwatch,Electronics,Wearables,191.83
+333,Tablet,Electronics,Mobiles,2921.22
+334,Novel,Books,Literature,3576.54
+335,  YOGA MAT  ,Sports,Fitness,664.35
+336,Tablet,Electronics,Mobiles,942.18
+337,Novel,Books,Literature,4176.93
+338,Mixer,Home,Kitchen,2239.89
+339,Smartphone,Electronics,Mobiles,2234.81
+340,Tennis Racket,Sports,Outdoor,485.37
+341,Coffee Maker,Home,Kitchen,1185.7
+342,T-Shirt,Fashion,Clothing,2601.37
+343,Headphones,Electronics,Audio,2598.77
+344,Coffee Maker,Home,Kitchen,3664.16
+345,Jeans,Fashion,Clothing,603.74
+346,Microwave,Home,Kitchen,950.15
+347,T-Shirt,Fashion,Clothing,968.02
+348,Dumbbells,Sports,Fitness,3796.78
+349,Novel,Books,Literature,3437.55
+350,Comics,Books,Entertainment,1683.72
+351,Microwave,Home,Kitchen,2254.84
+352,  DUMBBELLS  ,Sports,Fitness,3193.79
+353,Vacuum Cleaner,Home,Appliances,375.24
+354,  PROGRAMMING BOOK  ,Books,Education,1621.0
+355,Football,Sports,Outdoor,378.76
+356,Mixer,Home,Kitchen,3258.87
+357,Headphones,Electronics,Audio,3010.99
+358,Dumbbells,Sports,Fitness,2943.61
+359,Smartwatch,Electronics,Wearables,4554.34
+360,  SCIENCE BOOK  ,Books,Education,1675.48
+361,Tennis Racket,Sports,Outdoor,839.22
+362,Smartwatch,Electronics,Wearables,607.16
+363,Mixer,Home,Kitchen,2572.29
+364,T-Shirt,Fashion,Clothing,1313.94
+365,Dumbbells,Sports,Fitness,2667.94
+366,Science Book,Books,Education,1883.1
+367,Cookware Set,Home,Cookware,2102.97
+368,Vacuum Cleaner,Home,Appliances,356.59
+369,Mixer,Home,Kitchen,1715.48
+370,Novel,Books,Literature,1492.32
+371,Science Book,Books,Education,1733.47
+372,Science Book,Books,Education,4592.06
+373,Cookware Set,Home,Cookware,731.86
+374,Tablet,Electronics,Mobiles,2838.72
+375,Microwave,Home,Kitchen,3383.57
+376,Programming Book,Books,Education,3265.52
+377,Tennis Racket,Sports,Outdoor,1872.96
+378,Coffee Maker,Home,Kitchen,983.29
+379,Jacket,Fashion,Outerwear,4743.57
+380,Cricket Bat,Sports,Outdoor,1210.06
+381,Jeans,Fashion,Clothing,478.11
+382,Headphones,Electronics,Audio,3877.29
+383,Programming Book,Books,Education,3343.45
+384,  SCIENCE BOOK  ,Books,Education,3026.51
+385,Jeans,Fashion,Clothing,986.15
+386,Science Book,Books,Education,3633.8
+387,Smartwatch,Electronics,Wearables,1885.07
+388,Sneakers,Fashion,Footwear,3091.92
+389,Cricket Bat,Sports,Outdoor,2716.65
+390,Cookware Set,Home,Cookware,4529.47
+391,Jacket,Fashion,Outerwear,3423.7
+392,Novel,Books,Literature,2362.23
+393,Cookware Set,Home,Cookware,2564.24
+394,Cricket Bat,Sports,Outdoor,4102.77
+395,Science Book,Books,Education,4377.71
+396,Smartwatch,Electronics,Wearables,4383.17
+397,Programming Book,Books,Education,3585.86
+398,Programming Book,Books,Education,1496.81
+399,Jacket,Fashion,Outerwear,2301.66
+400,Science Book,Books,Education,4172.13
+401,Smartphone,Electronics,Mobiles,4101.85
+402,Mixer,Home,Kitchen,2132.99
+403,Tennis Racket,Sports,Outdoor,1932.41
+404,Football,Sports,Outdoor,1937.07
+405,Tablet,Electronics,Mobiles,4661.05
+406,Microwave,Home,Kitchen,774.24
+407,Cookware Set,Home,Cookware,3510.75
+408,Sneakers,Fashion,Footwear,2298.15
+409,Laptop,Electronics,Computers,193.12
+410,Jeans,Fashion,Clothing,2789.14
+411,Comics,Books,Entertainment,2173.95
+412,Microwave,Home,Kitchen,1575.64
+413,Smartphone,Electronics,Mobiles,2157.15
+414,Novel,Books,Literature,407.76
+415,Tennis Racket,Sports,Outdoor,2726.66
+416,Comics,Books,Entertainment,1285.5
+417,Jacket,Fashion,Outerwear,2203.27
+418,Biography,Books,Literature,1278.76
+419,Cricket Bat,Sports,Outdoor,3355.42
+420,Headphones,Electronics,Audio,4875.81
+421,Headphones,Electronics,Audio,2766.0
+422,Comics,Books,Entertainment,199.64
+423,Football,Sports,Outdoor,3214.79
+424,Coffee Maker,Home,Kitchen,3761.85
+425,Mixer,Home,Kitchen,1789.53
+426,Headphones,Electronics,Audio,3702.42
+427,Microwave,Home,Kitchen,317.24
+428,Biography,Books,Literature,4086.19
+429,  SNEAKERS  ,Fashion,Footwear,4906.01
+430,Cricket Bat,Sports,Outdoor,4076.34
+431,Smartwatch,Electronics,Wearables,281.22
+432,T-Shirt,Fashion,Clothing,3976.44
+433,Tablet,Electronics,Mobiles,4673.52
+434,Novel,Books,Literature,4946.7
+435,Novel,Books,Literature,1341.24
+436,Jacket,Fashion,Outerwear,1849.17
+437,Tablet,Electronics,Mobiles,1438.76
+438,Cookware Set,Home,Cookware,4458.48
+439,Dumbbells,Sports,Fitness,1761.28
+440,Sneakers,Fashion,Footwear,3491.14
+441,Vacuum Cleaner,Home,Appliances,1406.93
+442,Smartwatch,Electronics,Wearables,486.74
+443,Science Book,Books,Education,2772.82
+444,Mixer,Home,Kitchen,492.34
+445,Coffee Maker,Home,Kitchen,2284.99
+446,Cricket Bat,Sports,Outdoor,3479.85
+447,Cookware Set,Home,Cookware,307.54
+448,Vacuum Cleaner,Home,Appliances,4990.94
+449,Mixer,Home,Kitchen,467.7
+450,Yoga Mat,Sports,Fitness,2614.12
+451,T-Shirt,Fashion,Clothing,799.62
+452,Novel,Books,Literature,270.51
+453,Smartphone,Electronics,Mobiles,3914.73
+454,Coffee Maker,Home,Kitchen,1975.99
+455,Programming Book,Books,Education,3064.96
+456,Yoga Mat,Sports,Fitness,1922.87
+457,  HEADPHONES  ,Electronics,Audio,774.71
+458,Cookware Set,Home,Cookware,1640.49
+459,Microwave,Home,Kitchen,4806.55
+460,Smartphone,Electronics,Mobiles,2545.32
+461,Tennis Racket,Sports,Outdoor,677.03
+462,Cookware Set,Home,Cookware,1151.4
+463,Biography,Books,Literature,3500.51
+464,Cricket Bat,Sports,Outdoor,700.92
+465,Smartwatch,Electronics,Wearables,946.02
+466,Football,Sports,Outdoor,4071.51
+467,Coffee Maker,Home,Kitchen,3576.75
+468,Comics,Books,Entertainment,1522.78
+469,Microwave,Home,Kitchen,3587.86
+470,Jacket,Fashion,Outerwear,2592.9
+471,Smartphone,Electronics,Mobiles,3981.12
+472,Sneakers,Fashion,Footwear,228.79
+473,Comics,Books,Entertainment,1907.66
+474,Science Book,Books,Education,3098.55
+475,Laptop,Electronics,Computers,1615.52
+476,Tennis Racket,Sports,Outdoor,2112.9
+477,Tennis Racket,Sports,Outdoor,461.38
+478,Mixer,Home,Kitchen,2304.88
+479,Biography,Books,Literature,728.84
+480,Comics,Books,Entertainment,991.62
+481,Sneakers,Fashion,Footwear,2564.03
+482,Laptop,Electronics,Computers,2638.7
+483,Microwave,Home,Kitchen,893.64
+484,Jacket,Fashion,Outerwear,4742.67
+485,Biography,Books,Literature,4245.08
+486,Microwave,Home,Kitchen,3211.78
+487,Biography,Books,Literature,713.33
+488,Vacuum Cleaner,Home,Appliances,2714.04
+489,Science Book,Books,Education,2999.86
+490,Science Book,Books,Education,938.88
+491,Comics,Books,Entertainment,1754.34
+492,Programming Book,Books,Education,4143.66
+493,Laptop,Electronics,Computers,322.76
+494,Biography,Books,Literature,3290.54
+495,Novel,Books,Literature,3128.73
+496,Smartwatch,Electronics,Wearables,4456.08
+497,Biography,Books,Literature,3245.35
+498,Cookware Set,Home,Cookware,1299.9
+499,Yoga Mat,Sports,Fitness,2322.37
+500,Smartphone,Electronics,Mobiles,2254.07

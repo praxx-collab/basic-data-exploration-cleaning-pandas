@@ -190,21 +190,93 @@ This repository contains my internship assignments completed as part of the **Ce
 
 ---
 
+## Assignment 08 – E-Commerce Analytics System (End-to-End Project)
+
+**Topics Covered**
+
+- Synthetic Data Generation using Python
+- Dirty Data Simulation
+- Data Cleaning & Validation
+- SQLite Database Design
+- SQL Analytics (Basic, Intermediate, Advanced)
+- Window Functions & CTEs
+- Cohort Analysis
+- Python + SQLite Integration
+- CLI-based Reporting Tool
+- Edge Case Handling & Testing
+
+**Key Features**
+
+- Generated realistic e-commerce datasets
+- Introduced real-world data inconsistencies
+- Cleaned and validated datasets
+- Built relational database using SQLite
+- Implemented **16 SQL analytical queries**
+- Developed CLI tool for business reporting
+- Implemented edge case validation
+
+**SQL Analysis Includes**
+
+- Revenue Analysis
+- Customer Insights
+- Product Performance
+- Return Analysis
+- Cohort Analysis
+- Ranking & Segmentation
+
+**Python Reporting Tool**
+
+- Accepts user input (date range)
+- Generates:
+  - Total Orders
+  - Total Revenue
+  - Unique Customers
+  - Top 3 Products
+  - Previous Period Comparison
+
+**Edge Case Handling**
+
+- Invalid Order IDs
+- Invalid Discounts
+- Zero Quantity
+- Future Dates
+
+**Files**
+
+- `scripts/`
+  - `generate_data.py`
+  - `create_dirty_data.py`
+  - `clean_data.py`
+  - `load_database.py`
+  - `run_sql.py`
+  - `report_generator.py`
+  - `edge_cases.py`
+- `sql/`
+  - `schema.sql`
+  - `basic_queries.sql`
+  - `intermediate_queries.sql`
+  - `advanced_queries.sql`
+- `database/ecommerce.db`
+- `output/cleaning_report.txt`
+- `data/` (raw, dirty, cleaned)
+- `README.md`
+
+---
+
 ## Technologies Used
 
-* Python
-* Pandas
-* MySQL
-* Apache Spark (PySpark)
-* Delta Lake
-* Microsoft Azure
-* Azure Storage Account
-* Azure Blob Storage
-* Azure Data Factory (ADF)
-* Databricks
-* Jupyter Notebook
-* VS Code
-* Git & GitHub
+- Python
+- Pandas
+- MySQL
+- SQLite
+- Apache Spark (PySpark)
+- Delta Lake
+- Microsoft Azure
+- Azure Data Factory (ADF)
+- Databricks
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
 
 ---
 

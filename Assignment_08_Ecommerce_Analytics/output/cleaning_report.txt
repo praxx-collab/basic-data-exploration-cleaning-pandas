@@ -1,0 +1,9 @@
+
+========== DATA CLEANING REPORT ==========
+
+Invalid Emails Found          : 20
+Missing Customer IDs Handled  : 94
+Negative Quantities Corrected : 60
+Broken Order References       : 0
+
+Cleaned CSV files saved successfully!
