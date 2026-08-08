@@ -263,6 +263,66 @@ This repository contains my internship assignments completed as part of the **Ce
 
 ---
 
+## Project – Healthcare Data Engineering Pipeline (Databricks)
+
+**Topics Covered**
+
+- Medallion architecture (Bronze, Silver, Gold)  
+- Data ingestion using PySpark  
+- Data cleaning and transformation  
+- Delta tables  
+- KPI generation  
+- Data validation and audit  
+
+**Pipeline Flow**
+
+Raw CSV → Bronze → Silver → Gold → Insights  
+
+**Key Features**
+
+- End-to-end data pipeline implementation  
+- Data cleaning and standardization  
+- KPI generation (patients, appointments, revenue)  
+- Audit checks for data validation  
+
+**Files**
+
+- `notebooks/`
+  - `00_setup_config.py`
+  - `01_ingest_bronze.py`
+  - `02_silver_patients.py`
+  - `03_silver_appointments.py`
+  - `04_silver_billing.py`
+  - `05_silver_treatments.py`
+  - `06_silver_doctors.py`
+  - `07_gold_kpis.py`
+  - `08_audit_report.py`
+
+- `data/`
+  - `patients.csv`
+  - `doctors.csv`
+  - `appointments.csv`
+  - `billing.csv`
+  - `treatments.csv`
+
+- `screenshots/`
+  - `01.png`
+  - `02.png`
+  - `03.png`
+  - `04.png`
+  - `05.png`
+  - `06.png`
+  - `07.png`
+  - `08.png`
+  - `09.png`
+  - `10.png`
+  - `11.png`
+
+- `README.md`
+
+---
+
+
 ## Technologies Used
 
 - Python
@@ -284,6 +344,6 @@ This repository contains my internship assignments completed as part of the **Ce
 ## Author
 
 **Prachurya Nanda**
-
-Data Engineer Intern | Computer Science Engineering Student
-
+ 
+Final Year CSE (IoT)  
+Data Engineering Intern at Celebal Technologies
